@@ -156,11 +156,9 @@ footer a {
 }
 
 .page-title {
-    background-color: white;
-    padding: 1rem;
-    text-align: center;
+    border-radius: 0;
     border-bottom: 3px solid var(--um-maize);
-    margin-bottom: 0;
+    margin-bottom: 2rem;
 }
 
 .page-title h1 {
@@ -171,13 +169,11 @@ footer a {
 
 main {
     padding: 1.5rem;
-    /* CSS Grid layout - each section becomes a grid row with 3 columns */
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 0; /* No gap to maintain current visual spacing */
+    gap: 0;
 }
 
-/* Make main content focusable for skip link */
 main:focus {
     outline: 3px solid var(--um-maize);
     outline-offset: 2px;
@@ -185,8 +181,6 @@ main:focus {
 
 section {
     margin-bottom: 4rem; 
-    border-radius: 8px;
-    /* Each section spans all 3 columns to maintain current full-width appearance */
     grid-column: 1 / -1;
 }
 
